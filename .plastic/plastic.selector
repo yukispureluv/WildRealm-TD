@@ -1,4 +1,3 @@
 repository "WildRealm TD/WildRealm TD@9072338579495@cloud"
   path "/"
-    br "/main"
-    co "/main"
+    smartbranch "/main/Meilenstein1"
